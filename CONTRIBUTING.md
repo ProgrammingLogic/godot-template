@@ -14,7 +14,9 @@ We use [trunk-based development](https://trunkbaseddevelopment.com/): everyone w
 2. Make the change, and commit as you go
 3. Run the [required checks](#required-checks)
 4. Open a pull request into `master`
-5. Merge it, then delete the branch
+5. Squash-merge it, then delete the branch
+
+Each pull request becomes one commit on `master`, so commits on your branch can be work in progress or backups. Git doesn't count a squash-merged branch as merged, so delete it locally with `git branch -D`.
 
 Don't commit directly to `master`. Aim to merge a branch within a couple of days. `master` must always run, so finish a large feature in small steps that each leave the game working.
 
@@ -97,8 +99,8 @@ BREAKING CHANGE: saves made before this version no longer load.
 ## Pull requests
 
 - **One purpose:** Each pull request does one thing and doesn't depend on another open pull request
-- **Title:** Use the commit message format, such as `feat(player): add dash`
-- **Description:** Say what changed, why, and how to check it. Add a screenshot or video for visual changes.
+- **Title:** Use the commit message format, such as `feat(player): add dash`. The squash merge makes the title the commit message on `master`.
+- **Description:** Say what changed, why, and how to check it. Add a screenshot or video for visual changes. For a breaking change, add the `BREAKING CHANGE:` footer to the squash commit message when you merge.
 
 ### Size
 
