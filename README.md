@@ -2,7 +2,7 @@
 Template for making games with Godot
 
 ## install pre-commit
-pre-commit hooks are used to automatically lint and format Godot code
+pre-commit hooks are used to automatically lint and format Godot code. They don't run the unit tests: see [CONTRIBUTING.md](CONTRIBUTING.md) for the required checks.
 
 ```bash
 # on Bazzite OS // macOS, pipx isn't installed, so brew is used
@@ -13,5 +13,5 @@ pipx install pre-commit
 pre-commit autoupdate
 pre-commit install
 pre-commit run --all-files
-````
+```
 
